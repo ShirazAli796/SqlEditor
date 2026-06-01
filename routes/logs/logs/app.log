@@ -1,0 +1,10 @@
+{"time":"2026-05-20 14:38:59","level":"INFO","message":"Application started successfully."}
+{"time":"2026-05-20 14:38:59","level":"INFO","message":"Database connection established \u2014 candyland_db @ MySQL 8.0"}
+{"time":"2026-05-20 14:38:59","level":"WARNING","message":"Cache miss on key \"product_list_v2\", rebuilding from DB."}
+{"time":"2026-05-20 14:38:59","level":"INFO","message":"User ahmed.khan@candyland.pk logged in from 192.168.1.4."}
+{"time":"2026-05-20 14:38:59","level":"ERROR","message":"Failed to send email notification: SMTP timeout after 30s."}
+{"time":"2026-05-20 14:38:59","level":"INFO","message":"Cron job \"daily_reports\" completed in 1.84s, 247 rows processed."}
+{"time":"2026-05-20 14:38:59","level":"WARNING","message":"Disk usage at 81% on \/var\/www \u2014 consider cleanup."}
+{"time":"2026-05-20 14:38:59","level":"FAILED","message":"Something went wrong during order #1042 payment gateway call."}
+{"time":"2026-05-20 14:38:59","level":"INFO","message":"API request GET \/api\/v1\/orders responded in 112ms."}
+{"time":"2026-05-20 14:38:59","level":"DEBUG","message":"Query plan: full table scan on distributors (missing index on region)."}
